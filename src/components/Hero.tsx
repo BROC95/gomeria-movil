@@ -1,5 +1,5 @@
 
-import React from 'react';
+// import React from 'react';
 import { MessageCircle, ArrowRight, ShieldCheck } from 'lucide-react';
 import { WHATSAPP_LINK } from '../constants';
 

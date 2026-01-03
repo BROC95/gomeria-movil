@@ -1,10 +1,10 @@
 
-import React from 'react';
+// import React from 'react';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import Services from '../components/Services';
 import { BENEFITS, WHATSAPP_LINK, PHONE_NUMBER } from '../constants';
-import { CheckCircle, PhoneCall } from 'lucide-react';
+import {  PhoneCall } from 'lucide-react';
 
 export default function LandingPage() {
   return (

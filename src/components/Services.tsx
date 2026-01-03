@@ -1,5 +1,5 @@
 
-import React from 'react';
+// import React from 'react';
 import { SERVICES } from '../constants';
 
 export default function Services() {

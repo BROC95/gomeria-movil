@@ -9,12 +9,12 @@ import {
   RotateCcw, 
   Phone 
 } from 'lucide-react';
-import { ServiceItem, BenefitItem } from './types';
+// import { ServiceItem, BenefitItem } from './types';
 
 export const PHONE_NUMBER = "+542914712139"; // Example
 export const WHATSAPP_LINK = `https://wa.me/542914712139?text=Hola!%20Necesito%20asistencia%20con%20mi%20vehículo`;
 
-export const SERVICES: ServiceItem[] = [
+export const SERVICES  = [
   {
     id: '1',
     title: 'Desmonte de Llantas',
@@ -41,7 +41,7 @@ export const SERVICES: ServiceItem[] = [
   }
 ];
 
-export const BENEFITS: BenefitItem[] = [
+export const BENEFITS = [
   {
     id: 'b1',
     title: 'Servicio a Domicilio',
